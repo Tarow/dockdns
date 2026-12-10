@@ -8,7 +8,7 @@ require (
 	github.com/a-h/templ v0.3.1118
 	github.com/cloudflare/cloudflare-go/v7 v7.16.0
 	github.com/ilyakaznacheev/cleanenv v1.5.0
-	github.com/moby/moby/api v1.57.0
+	github.com/moby/moby/api v1.57.1
 	github.com/moby/moby/client v0.6.3
 )
 
