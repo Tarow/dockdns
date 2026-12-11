@@ -65,7 +65,7 @@
               ./static
             ];
           };
-          vendorHash = "sha256-aj8wIdcF4FGehtZSI2as7zgjZ+qeWqQp7jSXW231CHQ=";
+          vendorHash = "sha256-aV4Au8/Bf6Vu7YtzdfpU75OB2j5xH8mG5u4x/unOLPg=";
           meta.mainProgram = "dockdns";
         };
 
